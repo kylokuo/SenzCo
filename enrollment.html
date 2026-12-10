@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="深至科技患者智能入排：患者提交资料，AI辅助多项目初筛，研究团队逐项核验，PI保留最终入组判断。体验医患双端交互。">
+  <meta name="theme-color" content="#f1f7f5"><title>患者智能入排 · 深至科技</title>
+  <link rel="icon" href="assets/favicon-symbol.png" type="image/png" sizes="56x56"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="site.css">
+  <script src="home.js" defer></script><script src="shared.js" defer></script><script src="enrollment.js" defer></script>
+</head>
+<body class="enrollment">
+<a href="#main" class="skip">跳至正文</a>
+<header class="site-header"><nav class="nav wrap" aria-label="网站导航">
+  <a class="brand" href="index.html" aria-label="Senz 深至科技，首页"><img src="assets/senz-logo-original.png" width="198" height="54" alt="Senz 深至科技"></a>
+  <div class="nav-links"><a href="index.html">首页</a><a href="enrollment.html" aria-current="page">智能入排</a><a href="followup.html">智能随访</a><a href="index.html#about">关于 Senz</a><a href="#demo" class="nav-cta">体验产品 <span aria-hidden="true">↗</span></a></div>
+  <details class="mobile-menu"><summary aria-label="展开网站导航"><span></span><span></span></summary><div><a href="index.html">首页</a><a href="enrollment.html" aria-current="page">患者智能入排</a><a href="followup.html">患者智能随访</a><a href="index.html#about">关于 Senz</a><a href="#demo">体验产品 ↗</a></div></details>
+</nav></header>
+<main id="main">
+  <section class="hero wrap product-hero"><div class="hero-layout"><div class="product-hero-copy"><p class="eyebrow">深至科技 · 患者智能入排</p><h1 class="product-slogan"><span class="slogan-line"><span class="slogan-phrase">让研究线索</span><wbr><span class="slogan-phrase">更快被发现</span></span><span class="slogan-line accent"><span class="slogan-phrase">让院外变化</span><wbr><span class="slogan-phrase">持续被看见</span></span></h1><p class="hero-question">这位患者，还有哪些研究机会？</p><p class="hero-description">几家医院的报告，一段尚未问清的治疗经历。让 AI 先整理材料、对照研究条件，把候选线索与原始依据一起交给团队。</p><div class="hero-actions"><a href="#demo" class="button">体验一次研究预筛 <span aria-hidden="true">↗</span></a><a href="#workflow" class="text-link">了解协作流程 ↓</a></div><div class="hero-footnote">病历整理 · 多研究预筛 · 逐条证据回查</div></div><div class="hero-art" aria-label="产品协作的虚构情景示意"><div class="research-visual"><div class="voice-note"><div class="round-avatar" aria-hidden="true">林</div><div><small>一次复诊 · 虚构情景</small><p>“这些报告，还需要补什么？”</p></div></div><div class="trace" aria-hidden="true"></div><div class="evidence-paper"><div class="paper-top"><i data-icon="scan"></i>研究 A · 条件核验示意</div><div class="paper-row"><strong>初筛发现候选</strong><span class="badge warn">待团队核实</span></div><div class="paper-row"><span>年龄与病理</span><span class="mini-tag">已有支持证据</span></div><div class="paper-row"><span>两份 HER2 结果</span><span class="badge warn">冲突待确认</span></div><div class="paper-row"><span>末次用药日期</span><span class="badge warn">待补充</span></div><div class="paper-bottom"><i data-icon="link"></i>摘要旁边，就是原始依据</div></div><div class="float-note"><span class="check-circle"><i data-icon="shield"></i></span>AI 发现线索，研究团队作最终判断。</div></div></div></div></section>
+  <div class="wrap"><div class="intro-strip">
+    <article><i data-icon="files"></i><h3>先收齐这一位患者的材料。</h3><p>患者授权后提供病历与报告，AI 辅助整理关键字段和治疗经过。</p></article>
+    <article><i data-icon="scan"></i><h3>打开明细，逐条看依据。</h3><p>查看候选研究与条目判断，随时回查原文；缺项和冲突保留待确认。</p></article>
+    <article><i data-icon="people"></i><h3>补证之后，交团队复核。</h3><p>CRC 追补资料，医生核实关键条件；正式筛选与入组由研究者依方案决定。</p></article>
+  </div></div>
+
+  <section id="demo" class="section demo-section" aria-labelledby="demo-heading"><div class="wrap">
+    <div class="demo-header"><div class="section-head"><p class="eyebrow">从一次提交开始</p><h2 id="demo-heading">先看到依据，<br>再作判断。</h2><p>从患者提交资料，到医生展开入排明细，体验一次补证与复核。</p></div><button class="reset-btn" data-action="reset" aria-label="重新体验入排演示"><i data-icon="reset"></i>重新体验</button></div>
+    <div class="demo-meta"><p>交互演示使用虚构患者、虚构研究与预设 AI 结果。无需真实资料，不连接医疗系统。</p><div class="role-switch" role="group" aria-label="选择演示视角"><button type="button" data-role="patient" aria-pressed="true">患者端</button><button type="button" data-role="doctor" aria-pressed="false">医生端</button></div></div>
+    <div class="demo-scenarios" role="group" aria-label="选择入排演示情景"><span>选择一个起点</span><button type="button" data-scenario="start" aria-pressed="true">从头体验 ↗</button><button type="button" data-scenario="evidence" aria-pressed="false">看看证据冲突</button><button type="button" data-scenario="exclusion" aria-pressed="false">看看不符合项</button></div><p class="scenario-disclosure" id="scenario-disclosure" aria-live="polite">从患者授权与资料准备开始；快捷情景会载入虚构资料和预设的模拟授权记录。</p><ol class="demo-progress" aria-label="本轮演示进度"><li aria-current="step">01 资料准备</li><li>02 条件核验</li><li>03 补证复核</li><li>04 PI 判定</li></ol>
+    <div class="demo-stage">
+      <div class="device-column is-focused" data-device="patient"><div class="device-label">患者端<span>提交资料 · 跟进进度</span></div><div class="phone"><div class="phone-status" aria-hidden="true"><span>9:41</span><span class="island"></span><span class="status-glyphs"><i data-icon="signal"></i><i data-icon="battery"></i></span></div><div class="phone-viewport" tabindex="0" aria-label="患者端演示，可滚动"><div class="phone-content" id="patient-view"></div></div><div class="phone-bottom" aria-hidden="true"></div></div></div>
+      <div class="bridge" aria-hidden="true"><div class="bridge-symbol"><i data-icon="sync"></i></div>同一份资料<br>双向协作</div>
+      <div class="device-column mobile-hidden" data-device="doctor"><div class="device-label">医生端<span>条件核验 · 研究协作</span></div><div class="phone"><div class="phone-status" aria-hidden="true"><span>9:41</span><span class="island"></span><span class="status-glyphs"><i data-icon="signal"></i><i data-icon="battery"></i></span></div><div class="phone-viewport" tabindex="0" aria-label="医生端演示，可滚动"><div class="phone-content" id="doctor-view"></div></div><div class="phone-bottom" aria-hidden="true"></div></div></div>
+    </div>
+    <p class="demo-guide" id="demo-guide" aria-live="polite"></p>
+    <noscript><p class="app-message warning">请启用 JavaScript 体验医患交互；本页的产品介绍仍可阅读。</p></noscript>
+  </div></section>
+
+  <section class="section wrap" id="capabilities"><div class="section-head"><p class="eyebrow">让依据随判断同行</p><h2>让研究线索，<br>更快被发现。</h2></div>
+    <div class="feature-grid">
+      <article class="feature-card"><h3>结论旁边，就是原文。</h3><p>条件、证据、来源位置一同呈现。研究团队可以直接回看病理或治疗记录，核实 AI 为什么这样判断。</p><div class="evidence-sample"><header>病理与受体状态 <span class="badge warn">待确认</span></header><blockquote>两次 HER2 记录不一致，需核对标本、检测时间与最新结论。</blockquote><div class="caption">2026.10.09 与 2026.11.18 · 病理资料示例</div></div></article>
+      <article class="feature-card"><h3>不知道，就明确留下。</h3><p>缺资料不会自动算“符合”，冲突证据不会静默覆盖。把问题变成具体待办，补齐后再核验。</p><ol class="mini-timeline"><li>发现缺项<span>末次用药日期未提供</span></li><li>生成补充任务<span>请提供包含治疗日期的记录</span></li><li>重新核验<span>保留新增依据与复核轨迹</span></li></ol></article>
+      <article class="feature-card wide"><div><h3>同一位患者，<br>同一条复核链路。</h3><p class="muted" style="margin-top:16px;font-size:16px">CRC 追补资料，医生核实关键条件，研究者依方案作出判断。患者知道还需补什么，团队回看每次补证与审核记录。</p></div><div class="evidence-sample" style="margin:0"><header>本次研究协作 <span class="badge">进度示意</span></header><ol class="mini-timeline"><li>患者补充资料<span>治疗记录与日期已提交</span></li><li>CRC 复核<span>核对条件，准备检查与知情同意流程</span></li><li>PI 最终判定<span>入组结果与后续安排回到患者端</span></li></ol></div></article>
+    </div>
+  </section>
+
+  <section class="section wrap" id="workflow"><div class="section-head"><p class="eyebrow">从发现到确认</p><h2>材料先整理，<br>入组依方案决定。</h2><p>研究方案先被团队确认，再进入规则与证据核验流程。</p></div>
+    <div class="flow"><article><b>01 · 患者</b><h3>授权与建档</h3><p>了解资料用途，选择参与，并向指定团队提供资料。</p></article><article><b>02 · AI 辅助</b><h3>多项目初筛</h3><p>逐条对照入排标准，呈现证据、冲突和缺项。</p></article><article><b>03 · 医生 / CRC</b><h3>拟入组审核</h3><p>选择候选项目，补资料，复核条件与例外。</p></article><article><b>04 · PI / CRC</b><h3>同意与检查</h3><p>PI 主导知情同意，CRC 安排并核验研究检查。</p></article><article><b>05 · PI</b><h3>最终判定</h3><p>确认是否入组，记录原因，衔接后续管理。</p></article></div>
+    <div class="privacy-block"><i data-icon="shield"></i><p>研究匹配需要明确的项目授权与团队权限。AI 候选推荐不等于正式入组；未符合条件、资料不足或患者拒绝，应分别记录和处理。</p></div>
+    <div class="faq"><details><summary>“智能入排”和普通预问诊有什么不同？</summary><p>预问诊整理就医诉求与病史，智能入排则对照具体研究方案的纳入、排除条件寻找候选。前者的病历信息可以作为输入，但不能替代研究筛选、知情同意或 PI 的入组判断。</p></details><details><summary>患者可以直接看到“已入组”吗？</summary><p>AI 初筛后只显示资料状态与审核进度。只有研究团队完成必要核验、知情同意与检查，且 PI 作出最终判定后，才向患者同步结果。</p></details><details><summary>上线时需要对接哪些流程？</summary><p>需按正式合作方案确认研究项目及版本、服务主体、资料授权、医生与 CRC / PI 权限，以及院内资料导入和审计流程。本页演示不表示已经完成院内对接。</p></details></div>
+  </section>
+
+  <aside class="research-note wrap" aria-labelledby="research-heading">
+    <div class="research-note-inner"><div><p class="eyebrow">外部研究参考 · 非本产品实测</p><h2 id="research-heading">研究依据，连同适用范围一起看。</h2><p>研究结果提供方向参考，不直接代表本产品在临床场景中的表现。</p></div>
+    <div class="research-detail"><div class="research-result"><strong>约 42.6%</strong><span>TrialGPT 辅助初筛耗时减少</span></div><p>2 名评估者，6 个病例 × 6 项试验，36 个配对的模拟研究。熟悉病例后计时，非入组全流程；数值为作者报告。</p><a href="https://doi.org/10.1038/s41467-024-53081-z" target="_blank" rel="noopener noreferrer">Jin et al. Nature Communications, 2024;15:9074. ↗</a></div></div>
+  </aside>
+  <div class="wrap"><section class="related"><div><p class="eyebrow">继续看见院外变化</p><h2>入组之后，陪伴继续。</h2><p>让院外变化持续被看见，也让研究期间的反馈与处置留在病程中。</p></div><a class="button secondary" href="followup.html">探索智能随访 <span aria-hidden="true">↗</span></a></section></div>
+</main>
+<footer class="site-footer"><div class="wrap"><div class="footer-grid"><div><a class="footer-brand" href="index.html" aria-label="Senz 深至科技，首页"><img src="assets/senz-logo-original.png" width="198" height="54" alt="Senz 深至科技"></a><p class="footer-mission">连接患者的日常，<br>与专业团队的每一次判断。</p></div><div><h2>探索产品</h2><a href="enrollment.html">患者智能入排</a><a href="followup.html">患者智能随访管理</a></div><div><h2>了解 Senz</h2><a href="index.html#about">关于深至科技</a><a href="index.html#experience">体验医患协作</a><a href="https://github.com/kylokuo/SenzCo" target="_blank" rel="noopener noreferrer">项目与说明 ↗</a></div></div><div class="footer-bottom"><span>© 2026 Senz 深至科技</span><p>产品交互演示，全部患者与研究资料均为虚构。预设逻辑不提供实际诊疗、研究筛选或入组服务，不代表任何医院的合作承诺。</p></div></div></footer>
+<dialog id="detail-dialog" class="modal" aria-labelledby="dialog-title"><div class="modal-inner"><div class="modal-header"><h2 id="dialog-title"></h2><button class="modal-close" aria-label="关闭资料" data-action="close-dialog">×</button></div><div id="dialog-body"></div></div></dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+</body></html>
